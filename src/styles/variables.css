@@ -1,0 +1,13 @@
+:root{
+    --primary:#6C63FF;
+    --secondary:#8B5CF6;
+    --accent:#06B6D4;
+    --background:#0F172A;
+    --card:#1E293B;
+    --white:#F8FAFC;
+    --text:#CBD5E1;
+    --gray:#94A3B8;
+    --shadow:0 15px 35px rgba(0,0,0,.35);
+    --radius:18px;
+    --transition:.35s ease;
+}
