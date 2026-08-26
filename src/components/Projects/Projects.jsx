@@ -12,7 +12,7 @@ const projects = [
     description: "Designed and developed a responsive portfolio website using React.js to showcase projects, technical skills, certifications, and professional experience. Implemented smooth animations with Framer Motion and optimized the application for performance and mobile devices.",
     tech: ["React.js", "JavaScript", "Framer Motion", "CSS3", "Vite"],
     github: "https://github.com/Durga15504/Personal-Portfolio.git",
-    demo: "#",
+    demo: "https://react-personal-portfolio-ivory.vercel.app/",
   },
 
   {
