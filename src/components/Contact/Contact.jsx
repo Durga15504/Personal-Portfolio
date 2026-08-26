@@ -18,8 +18,7 @@ const [status, setStatus] = useState("");
 
 const handleChange = (e) => {
   setFormData({
-    ...formData,
-    [e.target.name]: e.target.value,
+    ...formData, [e.target.name]: e.target.value,
   });
 };
 
@@ -64,9 +63,6 @@ setTimeout(() => {
   setLoading(false);
 };
 
-console.log(import.meta.env);
-console.log(import.meta.env.VITE_EMAILJS_SERVICE_ID);
-
 
   return (
     <section className="contact" id="contact">
@@ -77,7 +73,7 @@ console.log(import.meta.env.VITE_EMAILJS_SERVICE_ID);
         transition={{ duration:.7 }}
         viewport={{ once:true }}
       >
-        Get In Touch
+        Let's Connect
       </motion.h2>
 
       <div className="contact-container">
@@ -91,11 +87,12 @@ console.log(import.meta.env.VITE_EMAILJS_SERVICE_ID);
         >
 
           <h3>Let's Build Something Amazing</h3>
-          <p> I'm currently looking for Frontend Developer opportunities. Feel free to contact me anytime. </p>
+          <p>I'm currently open to Frontend Developer, React Developer, and Entry-Level Software Engineer opportunities. </p>
+          <p>If you'd like to discuss a role, collaborate on a project, or simply connect, I'd be happy to hear from you.</p>
 
           <div className="info">
             <p> <FaEnvelope /> durgabhavanikolla7@gmail.com </p>
-            <p> <FaPhoneAlt /> +91 XXXXXXXXXX </p>
+            <p> <FaPhoneAlt /> +91-8341751309 </p>
             <p> <FaMapMarkerAlt /> Vijayawada, Andhra Pradesh </p>
           </div>
 

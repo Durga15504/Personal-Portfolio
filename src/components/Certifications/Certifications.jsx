@@ -40,47 +40,26 @@ function Certifications() {
   return (
     <section className="certifications" id="certifications">
 
-      <h2 className="section-title">
-        Certifications
-      </h2>
+      <h2 className="section-title"> Certifications </h2>
 
       <p className="section-subtitle">
         Professional certifications that enhanced my frontend development, programming, and software engineering skills.
       </p>
 
       <div className="certificate-grid">
-
         {certifications.map((item, index) => (
-
-  <motion.div
-    key={index}
-    className="certificate-card"
-    initial={{ opacity: 0, y: 40 }}
-    whileInView={{ opacity: 1, y: 0 }}
-    transition={{
-      duration: 0.5,
-      delay: index * 0.1,
-    }}
-    viewport={{ once: true }}
-  >
-
-    <div className="certificate-icon">
-      <FaAward />
-    </div>
-
-    <h3>{item.title}</h3>
-
-    <p>{item.issuer}</p>
-
-    <span>{item.duration}</span>
-
-    <a href={item.link} target="_blank" rel="noreferrer">
-      View Certificate <FaExternalLinkAlt />
-    </a>
-
-  </motion.div>
-
-))}
+          <motion.div key={index} className="certificate-card" initial={{ opacity: 0, y: 40 }} whileInView={{ opacity: 1, y: 0 }} transition={{ duration: 0.5, delay: index * 0.1 }} viewport={{ once: true }} >
+            
+            <div className="certificate-icon"> <FaAward /> </div> 
+            
+            <h3>{item.title}</h3> 
+            <p>{item.issuer}</p>
+            <span>{item.duration}</span>
+            
+            <a href={item.link} target="_blank" rel="noreferrer"> View Certificate <FaExternalLinkAlt /> </a>
+            
+          </motion.div>
+        ))}
 
       </div>
 

@@ -16,17 +16,13 @@ function Hero() {
 
       <div className="hero-left">
 
-        <span className="hero-badge">
-          Available for Frontend Developer Opportunities
-        </span>
-        
-        <p>Hello, I'm</p>
+        <span className="hero-badge"> Available for Frontend Developer Opportunities </span>
+        <p>Hi, I'm</p>
         <h1> Durga Bhavani </h1>
-
-        <h2>Frontend Developer</h2>
+        <h2>Frontend Developer | React.js Enthusiast | Full Stack Learner</h2>
 
         <p className="hero-description">
-          Frontend Developer with a strong foundation in HTML, CSS, React.js, JavaScript, and responsive web development. Currently working at NRSC (ISRO), while actively building modern web applications and seeking opportunities to contribute as a Software Developer.
+          I build responsive, user-friendly web applications using React.js, JavaScript, HTML, CSS, and modern web technologies. I enjoy creating clean interfaces, integrating APIs, and continuously expanding my backend development skills with Node.js and Express.js.
         </p>
 
         <div className="tech-badges">
@@ -39,71 +35,29 @@ function Hero() {
         </div>
 
         <div className="hero-buttons">
-
-          <a
-            href={resume}
-            download
-            className="primary-btn"
-          >
-            <FaDownload />
-            Resume
-          </a>
-
-          <a
-            href="#projects"
-            className="secondary-btn"
-          >
-            View Projects
-            <FaArrowRight />
-          </a>
-
+          <a href={resume} className="primary-btn" target="_blank" rel="noreferrer" > <FaDownload /> View Resume </a>
+          <a href="#projects" className="secondary-btn" > View Projects <FaArrowRight /> </a>
         </div>
 
         <div className="social-icons">
-
-          <a
-            href="https://github.com/Durga15504"
-            target="_blank"
-            rel="noreferrer"
-            aria-label="GitHub"
-          >
-            <FaGithub />
+          <a href="https://github.com/Durga15504" target="_blank" rel="noreferrer" aria-label="GitHub" > <FaGithub /> </a>
+          <a href="https://www.linkedin.com/in/durga-bhavani-kolla-0b93a131b/" target="_blank" rel="noreferrer"
+            aria-label="LinkedIn" > <FaLinkedin />
           </a>
-
-          <a
-            href="https://www.linkedin.com/in/durga-bhavani-kolla-0b93a131b/"
-            target="_blank"
-            rel="noreferrer"
-            aria-label="LinkedIn"
-          >
-            <FaLinkedin />
-          </a>
-
-          <a
-            href="mailto:durgabhavanikolla7@gmail.com"
-            aria-label="Email"
-          >
-            <FaEnvelope />
-          </a>
-
+          <a href="mailto:durgabhavanikolla7@gmail.com"  aria-label="Email" > <FaEnvelope /> </a>
         </div>
 
       </div>
 
       <div className="hero-right">
-
         <div className="blob blob1"></div>
         <div className="blob blob2"></div>
 
         <div className="image-card">
-          <img
-            src={profile}
-            alt="Durga Bhavani"
-          />
+          <img src={profile} alt="Durga Bhavani" />
         </div>
 
       </div>
-
     </section>
   );
 }

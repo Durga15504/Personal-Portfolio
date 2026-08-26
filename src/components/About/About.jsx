@@ -21,25 +21,16 @@ function About() {
         <div className="about-content">
           <h3>Frontend Developer</h3>
 
-          <p>
-            I'm a Frontend Developer passionate about building modern,
-            responsive, and user-friendly web applications using React.js,
-            JavaScript, HTML, and CSS.
+          <p>I am a Computer Science graduate with hands-on experience in developing responsive web applications using React.js, JavaScript, HTML, and CSS.
           </p>
 
-          <p>
-            Currently, I work as a <strong>Technical Support Personnel</strong> at
-            <strong> NRSC (ISRO)</strong>, where I support production web
-            applications, monitor workflows, perform PostgreSQL database
-            operations, and collaborate with developers to ensure reliable
-            application performance.
+          <p>Alongside frontend development, I am expanding my skills in Node.js, Express.js, REST APIs, and SQL to become a full stack developer.
           </p>
 
-          <p>
-            Outside of my professional role, I continuously improve my frontend
-            skills by building real-world React projects and learning modern web
-            technologies. I'm actively seeking opportunities as a Frontend
-            Developer where I can contribute, learn, and grow.
+          <p>Currently, I work as a Technical Support Personnel at NRSC (ISRO), where I support large-scale government applications by monitoring automated schedulers, managing PostgreSQL databases, resolving technical issues, and maintaining data accuracy across multiple projects.
+          </p>
+
+          <p>I enjoy building practical applications that solve real-world problems while writing clean, maintainable, and user-focused code.
           </p>
         </div>
 

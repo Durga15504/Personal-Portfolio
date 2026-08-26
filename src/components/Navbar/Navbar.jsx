@@ -9,11 +9,10 @@ function Navbar() {
   const [activeSection, setActiveSection] = useState("about");
 
   useEffect(() => {
-  const sections = document.querySelectorAll("section[id]");
-
-  const observer = new IntersectionObserver(
-    (entries) => {
-      entries.forEach((entry) => {
+    const sections = document.querySelectorAll("section[id]");
+    
+    const observer = new IntersectionObserver(
+      (entries) => { entries.forEach((entry) => {
         if (entry.isIntersecting) {
           setActiveSection(entry.target.id);
         }

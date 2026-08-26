@@ -16,8 +16,7 @@ function ScrollTop() {
         
         visible && ( 
         <button className="scroll-top" onClick={()=>window.scrollTo({
-            top:0,
-            behavior:"smooth"
+            top:0, behavior:"smooth"
         })} > ↑ </button>
     )
 )

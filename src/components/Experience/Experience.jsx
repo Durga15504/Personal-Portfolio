@@ -17,50 +17,24 @@ function Experience() {
 
         <div className="experience-content">
 
-          <span className="duration">
-            Dec 2025 – Present
-          </span>
-
-          <h3>Technical Support Personnel</h3>
-
+          <h3>Technical Support Personnel (Contract)</h3>
           <h4>NRSC (ISRO)</h4>
+          <span className="duration"> December 2025 – Present </span>
 
           <ul>
-
-            <li>
-              Monitored production web applications for
-              ministry-level projects.
-            </li>
-
-            <li>
-              Performed PostgreSQL CRUD operations
-              and database validation.
-            </li>
-
-            <li>
-              Monitored schedulers and resolved
-              production support issues.
-            </li>
-
-            <li>
-              Worked on WDC, WBIS, MGNREGA
-              and Yuktdhara applications.
-            </li>
-
+            <li>Monitor and maintain automated schedulers supporting government web applications.</li>
+            <li>Perform PostgreSQL database operations to ensure data accuracy and consistency.</li>
+            <li>Troubleshoot production issues and provide technical support for MGNREGA, WDC, and WBIS projects.</li>
+            <li>Validate and update geospatial datasets used in government information systems.</li>
+            <li>Collaborate with cross-functional teams to ensure smooth system operations.</li>
           </ul>
 
           <div className="tech-stack">
-
             <span>React</span>
-
             <span>PostgreSQL</span>
-
             <span>SQL</span>
-
             <span>Git</span>
-
           </div>
-
         </div>
 
       </div>

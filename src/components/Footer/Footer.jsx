@@ -9,7 +9,7 @@ function Footer() {
 
       <h2>Durga Bhavani</h2>
 
-      <p> Frontend Developer passionate about building modern, responsive, and user-friendly web applications using React.js. </p>
+      <p> Thank you for visiting my portfolio. I'm always interested in learning, collaborating, and contributing to meaningful software projects. </p>
 
       <div className="footer-social">
 

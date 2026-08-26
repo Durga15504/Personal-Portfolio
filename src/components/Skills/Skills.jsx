@@ -25,8 +25,11 @@ const tools = [
   "Git",
   "GitHub",
   "VS Code",
+  "Vite",
   "Postman",
 ];
+
+const others = ["Framer Motion", "Leaflet.js"]
 
 function Skills() {
   return (
@@ -37,7 +40,7 @@ function Skills() {
         transition={{ duration: 0.6 }}
         viewport={{ once: true }}
       >
-        My Skills
+        Technical Skills
       </motion.h2>
 
       <div className="skills-wrapper">
@@ -45,6 +48,7 @@ function Skills() {
         <SkillCategory title="Backend" skills={backend} />
         <SkillCategory title="Database" skills={database} />
         <SkillCategory title="Tools" skills={tools} />
+        <SkillCategory title="Others" skills={others} />
       </div>
     </section>
   );

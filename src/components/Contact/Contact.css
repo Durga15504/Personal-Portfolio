@@ -1,126 +1,81 @@
 .contact{
-
     padding:120px 8%;
 }
 
 .contact h2{
-
     text-align:center;
-
     font-size:46px;
-
-    color:var(--primary);
-
     margin-bottom:70px;
 }
 
 .contact-container{
-
     display:grid;
-
     grid-template-columns:1fr 1fr;
-
     gap:60px;
 }
 
 
 .contact-info h3{
-
     font-size:34px;
-
     margin-bottom:20px;
 }
 
 .contact-info p{
-
     color:var(--gray);
-
     line-height:1.8;
-
     margin-bottom:20px;
 }
 
 .info{
-
     margin-top:35px;
 }
 
 .info p{
-
     display:flex;
-
     align-items:center;
-
     gap:12px;
-
     color:white;
 }
 
 .social-links{
-
     display:flex;
-
     gap:20px;
-
     margin-top:35px;
 }
 
 .social-links a{
-
     width:48px;
-
     height:48px;
-
     display:flex;
-
     justify-content:center;
-
     align-items:center;
-
     border-radius:50%;
-
     background:rgba(255,255,255,.08);
-
     color:white;
-
     font-size:22px;
-
     transition:.3s;
 }
 
 .social-links a:hover{
-
     background:var(--primary);
-
     transform:translateY(-5px);
 }
 
 .contact-form{
-
     display:flex;
-
     flex-direction:column;
-
     gap:20px;
 }
 
 .contact-form input,
 .contact-form textarea{
-
     width:100%;
-
     padding:16px;
-
     border:none;
-
     border-radius:12px;
-
     background:rgba(255,255,255,.05);
-
     color:white;
-
     outline:none;
-
     border:1px solid rgba(255,255,255,.08);
 }
 
@@ -131,47 +86,32 @@
 
 .contact-form input:focus,
 .contact-form textarea:focus{
-
     border-color:var(--primary);
-
 }
 
 .contact-form textarea{
-
     resize:none;
 }
 
 .contact-form button{
-
     height:55px;
-
     border:none;
-
     border-radius:12px;
-
     background:linear-gradient(135deg, #6C63FF, #5A52E8);
-
     color:white;
-
     font-size:18px;
-
     cursor:pointer;
-
     transition:.3s;
 }
 
 .contact-form button:hover{
-
     transform:translateY(-3px);
 }
 
 @media(max-width:900px){
-
-.contact-container{
-
-grid-template-columns:1fr;
-}
-
+    .contact-container{
+        grid-template-columns:1fr;
+    }
 }
 
 .contact-form button:disabled {
