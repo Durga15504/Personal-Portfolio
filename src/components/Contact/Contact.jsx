@@ -92,7 +92,7 @@ setTimeout(() => {
 
           <div className="info">
             <p> <FaEnvelope /> durgabhavanikolla7@gmail.com </p>
-            <p> <FaPhoneAlt /> +91-8341751309 </p>
+            <p> <FaPhoneAlt /> +91-7842602004 </p>
             <p> <FaMapMarkerAlt /> Vijayawada, Andhra Pradesh </p>
           </div>
 
