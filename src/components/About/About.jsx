@@ -19,13 +19,17 @@ function About() {
       <div className="about-container">
         {/* Left */}
         <div className="about-content">
-          <h3>Frontend Developer</h3>
+          <h3>GIS Developer</h3>
 
-          <p>I am a GIS Developer and Geospatial Software Engineer with a B.Tech in Artificial Intelligence & Machine Learning (8.59 CGPA) and hands-on experience at the National Remote Sensing Centre (NRSC), ISRO.
-            I specialize in automating large-scale raster and vector workflows, managing PostgreSQL/PostGIS spatial databases, and publishing geospatial services through GeoServer REST APIs.</p>
+          <p>
+            I am a GIS Developer and Geospatial Software Engineer with a B.Tech in Artificial Intelligence & Machine Learning (8.59 CGPA) and hands-on experience at the National Remote Sensing Centre (NRSC), ISRO.
+            I specialize in automating large-scale raster and vector workflows, managing PostgreSQL/PostGIS spatial databases, and publishing geospatial services through GeoServer REST APIs.
+          </p>
           
-          <p>Alongside backend geospatial engineering, I build responsive, interactive web mapping interfaces using React.js and Leaflet.
-            My work bridges heavy spatial data processing with clean, accessible web applications—supporting national platforms like Bhuvan, MGNREGA, and Yuktdhara.</p>
+          <p>
+            Alongside backend geospatial engineering, I build responsive, interactive web mapping interfaces using React.js and Leaflet.
+            My work bridges heavy spatial data processing with clean, accessible web applications—supporting national platforms like Bhuvan, MGNREGA, and Yuktdhara.
+          </p>
         </div>
 
         {/* Right */}
@@ -34,7 +38,7 @@ function About() {
             <FaMapMarkerAlt />
             <div>
               <h4>Location</h4>
-              <span>Vijayawada, Andhra Pradesh</span>
+              <span>Vijayawada / Hyderabad, India</span>
             </div>
           </div>
 
@@ -42,7 +46,7 @@ function About() {
             <FaGraduationCap />
             <div>
               <h4>Education</h4>
-              <span>B.Tech (AI & ML)</span>
+              <span>B.Tech (AI & ML) – 8.59 CGPA</span>
             </div>
           </div>
 
@@ -50,7 +54,7 @@ function About() {
             <FaBriefcase />
             <div>
               <h4>Current Role</h4>
-              <span>Technical Support Personnel - NRSC (ISRO)</span>
+              <span>GIS Developer (Technical Support) – NRSC, ISRO</span>
             </div>
           </div>
 
@@ -58,7 +62,7 @@ function About() {
             <FaBullseye />
             <div>
               <h4>Career Goal</h4>
-              <span>Frontend Developer</span>
+              <span>GIS Developer / Geospatial Software Engineer</span>
             </div>
           </div>
         </div>
@@ -67,32 +71,32 @@ function About() {
       <div className="highlights">
         <div className="highlight">
           <FaCheckCircle />
-          React Development
+          GIS Workflow Automation
         </div>
 
         <div className="highlight">
           <FaCheckCircle />
-          Responsive Web Design
+          Satellite Imagery Processing
         </div>
 
         <div className="highlight">
           <FaCheckCircle />
-          REST API Integration
+          PostgreSQL / PostGIS
         </div>
 
         <div className="highlight">
           <FaCheckCircle />
-          PostgreSQL
+          GeoServer & REST APIs
         </div>
 
         <div className="highlight">
           <FaCheckCircle />
-          Git & GitHub
+          React.js & Leaflet Web GIS
         </div>
 
         <div className="highlight">
           <FaCheckCircle />
-          Problem Solving
+          Python (GDAL, PyQt6)
         </div>
       </div>
     </section>
