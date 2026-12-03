@@ -21,17 +21,11 @@ function About() {
         <div className="about-content">
           <h3>Frontend Developer</h3>
 
-          <p>I am a Computer Science graduate with hands-on experience in developing responsive web applications using React.js, JavaScript, HTML, and CSS.
-          </p>
-
-          <p>Alongside frontend development, I am expanding my skills in Node.js, Express.js, REST APIs, and SQL to become a full stack developer.
-          </p>
-
-          <p>Currently, I work as a Technical Support Personnel at NRSC (ISRO), where I support large-scale government applications by monitoring automated schedulers, managing PostgreSQL databases, resolving technical issues, and maintaining data accuracy across multiple projects.
-          </p>
-
-          <p>I enjoy building practical applications that solve real-world problems while writing clean, maintainable, and user-focused code.
-          </p>
+          <p>I am a GIS Developer and Geospatial Software Engineer with a B.Tech in Artificial Intelligence & Machine Learning (8.59 CGPA) and hands-on experience at the National Remote Sensing Centre (NRSC), ISRO.
+            I specialize in automating large-scale raster and vector workflows, managing PostgreSQL/PostGIS spatial databases, and publishing geospatial services through GeoServer REST APIs.</p>
+          
+          <p>Alongside backend geospatial engineering, I build responsive, interactive web mapping interfaces using React.js and Leaflet.
+            My work bridges heavy spatial data processing with clean, accessible web applications—supporting national platforms like Bhuvan, MGNREGA, and Yuktdhara.</p>
         </div>
 
         {/* Right */}
