@@ -19,11 +19,10 @@ function Hero() {
         <span className="hero-badge"> Available for Frontend Developer Opportunities </span>
         <p>Hi, I'm</p>
         <h1> Durga Bhavani </h1>
-        <h2>Frontend Developer | React.js Enthusiast | Full Stack Learner</h2>
+        <h2>GIS Developer | Geospatial Software Engineer</h2>
 
         <p className="hero-description">
-          I build responsive, user-friendly web applications using React.js, JavaScript, HTML, CSS, and modern web technologies. I enjoy creating clean interfaces, integrating APIs, and continuously expanding my backend development skills with Node.js and Express.js.
-        </p>
+          Building national-scale geospatial automation pipelines, spatial databases, and interactive web mapping applications with Python, PostGIS, GeoServer, and React.js.</p>
 
         <div className="tech-badges">
           <span>React.js</span>
