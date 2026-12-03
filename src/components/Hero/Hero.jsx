@@ -16,7 +16,7 @@ function Hero() {
 
       <div className="hero-left">
 
-        <span className="hero-badge"> Available for Frontend Developer Opportunities </span>
+        <span className="hero-badge"> Available for GIS Developer Opportunities </span>
         <p>Hi, I'm</p>
         <h1> Durga Bhavani </h1>
         <h2>GIS Developer | Geospatial Software Engineer</h2>
