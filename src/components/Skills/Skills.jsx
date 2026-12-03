@@ -1,35 +1,46 @@
 import "./Skills.css";
 import { motion } from "framer-motion";
 
-const frontend = [
-  "HTML5",
-  "CSS3",
-  "JavaScript (ES6+)",
-  "Bootstrap",
-  "React.js",
-  "Responsive Design",
+const geospatial = [
+  "QGIS",
+  "GeoServer",
+  "GDAL",
+  "Rasterio",
+  "GeoPandas",
+  "Shapely",
+  "EPSG:4326 / 3857",
+  "Raster & Vector Processing",
 ];
 
-const backend = [
-  "REST API",
-  "Node.js",
-  "Express.js",
+const languagesAndWeb = [
+  "Python",
+  "JavaScript (ES6+)",
+  "React.js",
+  "Leaflet.js",
+  "SQL",
+  "HTML5 & CSS3",
+];
+
+const backendAndApis = [
+  "FastAPI",
+  "GeoServer REST API",
+  "REST APIs",
+  "PyQt6",
 ];
 
 const database = [
   "PostgreSQL",
+  "PostGIS",
   "MySQL",
 ];
 
 const tools = [
   "Git",
   "GitHub",
-  "VS Code",
-  "Vite",
   "Postman",
+  "Vercel",
+  "VS Code",
 ];
-
-const others = ["Framer Motion", "Leaflet.js"]
 
 function Skills() {
   return (
@@ -44,11 +55,11 @@ function Skills() {
       </motion.h2>
 
       <div className="skills-wrapper">
-        <SkillCategory title="Frontend" skills={frontend} />
-        <SkillCategory title="Backend" skills={backend} />
-        <SkillCategory title="Database" skills={database} />
-        <SkillCategory title="Tools" skills={tools} />
-        <SkillCategory title="Others" skills={others} />
+        <SkillCategory title="Geospatial & GIS" skills={geospatial} />
+        <SkillCategory title="Programming & Web GIS" skills={languagesAndWeb} />
+        <SkillCategory title="Backend, Desktop & APIs" skills={backendAndApis} />
+        <SkillCategory title="Databases" skills={database} />
+        <SkillCategory title="Tools & Deployment" skills={tools} />
       </div>
     </section>
   );
