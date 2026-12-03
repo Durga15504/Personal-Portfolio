@@ -10,33 +10,41 @@ function Experience() {
       </div>
 
       <div className="experience-card">
-
         <div className="experience-icon">
           <FaBriefcase />
         </div>
 
         <div className="experience-content">
-
-          <h3>Technical Support Personnel (Contract)</h3>
-          <h4>NRSC (ISRO)</h4>
-          <span className="duration"> December 2025 – Present </span>
+          <h3>Technical Support Personnel</h3>
+          <h4>National Remote Sensing Centre (NRSC), ISRO – Shadnagar</h4>
+          <span className="duration">December 2025 – Present</span>
 
           <ul>
-            <li>Monitor and maintain automated schedulers supporting government web applications.</li>
-            <li>Perform PostgreSQL database operations to ensure data accuracy and consistency.</li>
-            <li>Troubleshoot production issues and provide technical support for MGNREGA, WDC, and WBIS projects.</li>
-            <li>Validate and update geospatial datasets used in government information systems.</li>
-            <li>Collaborate with cross-functional teams to ensure smooth system operations.</li>
+            <li>
+              Engineered Python automation scripts using GDAL, GeoPandas, PyQt6, and QGIS to streamline raster/vector processing and GeoServer REST API publishing, cutting manual deployment time by ~75%.
+            </li>
+            <li>
+              Managed spatial schemas, CRUD operations, CRS checks (EPSG:4326 / 3857), and geometry/attribute validation across PostgreSQL/PostGIS production databases.
+            </li>
+            <li>
+              Configured GeoServer map layers, SLD styles, and batch publishing workflows for large-scale raster and vector geospatial datasets.
+            </li>
+            <li>
+              Monitored and troubleshot high-availability production GIS workflows for national governance platforms (MGNREGA, WDC, WBIS, and Yuktdhara), maintaining 99%+ workflow uptime.
+            </li>
           </ul>
 
           <div className="tech-stack">
-            <span>React</span>
-            <span>PostgreSQL</span>
-            <span>SQL</span>
-            <span>Git</span>
+            <span>Python</span>
+            <span>GDAL</span>
+            <span>GeoPandas</span>
+            <span>PyQt6</span>
+            <span>PostgreSQL / PostGIS</span>
+            <span>GeoServer</span>
+            <span>QGIS</span>
+            <span>React.js</span>
           </div>
         </div>
-
       </div>
     </section>
   );
