@@ -6,6 +6,24 @@ import portfolioImg from "../../assets/portfolio.png";
 import LiveLocationImg from "../../assets/LiveLocation.png";
 
 const projects = [
+    {
+    title: "India-Wide Satellite Imagery Processing & Mosaicking (ESRI – Bhuvan)",
+    image: bhuvan,
+    description: "Built an automated Python pipeline (GDAL, Rasterio, GeoPandas, Shapely) that partitions India-wide shapefile boundaries into 2-degree spatial blocks (EPSG:4326), acquires 38,000–41,000+ WMTS satellite tiles per block, and stitches georeferenced GeoTIFF mosaics ranging from 235 GB to 640+ GB.",
+    tech: ["Python", "GDAL", "Rasterio", "GeoPandas", "Shapely", "WMTS", "EPSG:4326", "QGIS"],
+    github: "https://github.com",
+    demo: ""
+  },
+    {
+    title: "Automated GIS Layer Publishing & Database Integration (PRAGATI – Bhuvan)",
+    image: bhuvan,
+    description: "Engineered a standalone Python/PyQt6 desktop tool integrated with PostgreSQL/PostGIS and GeoServer REST APIs to automate shapefile validation, CRS checks (EPSG:4326/3857), SLD styling (Point/Line/Polygon), PDF–shapefile matching, and batch publishing—cutting project deployment time by ~75% (from 30–40 min to 7–10 min).",
+    tech: ["Python", "PyQt6", "GeoServer REST API", "PostgreSQL", "PostGIS", "QGIS"],
+    github: "https://github.com",
+    demo: ""
+  },
+
+
   {
     title: "Personal Portfolio",
     image: portfolioImg,
